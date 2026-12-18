@@ -1,0 +1,9 @@
+namespace: memcached-operator-rs-system
+resources:
+- crd/memcached.yaml
+- rbac/rbac.yaml
+- manager/manager.yaml
+images:
+- name: controller
+  newName: controller
+  newTag: latest

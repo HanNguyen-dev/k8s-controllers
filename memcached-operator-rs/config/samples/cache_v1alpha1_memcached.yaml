@@ -1,0 +1,8 @@
+apiVersion: cache.my.domain/v1alpha1
+kind: Memcached
+metadata:
+  labels:
+    app.kubernetes.io/name: memcached-operator-rs
+  name: memcached-sample
+spec:
+  size: 2
